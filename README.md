@@ -1,8 +1,6 @@
 # Hi, I'm Sai 👋
 
-Math + CS @ UIUC. **Currently interested in:** quant trading / research roles, systematic strategies, market microstructure, and low-latency data systems.
-
-🎓 B.S. Applied Mathematics (CS minor) at the **University of Illinois Urbana-Champaign**, continuing into an **M.S. in Computer Science** at UIUC. Fundamentals specialization in machine learning.
+🎓 B.S. Applied Mathematics (CS minor) at the **University of Illinois Urbana-Champaign**
 
 ---
 
@@ -22,8 +20,6 @@ Math + CS @ UIUC. **Currently interested in:** quant trading / research roles, s
 
 ## 🔬 Research
 
-**Prediction-Market Microstructure — RFQ vs. CLOB Execution Quality** *(independent study, working paper in progress)* — Measuring price improvement, adverse selection, and channel composition across Kalshi's request-for-quote and central-limit-order-book mechanisms, grounded in fixed-income microstructure literature. Building tick-level recording infrastructure to capture prediction-market data for the analysis.
-
 **Wildfire-Risk Options** *(research workstream)* — Data curation and econometrics (WUMI wildfire-risk plus CAISO datasets) toward pricing options on wildfire risk conditional on environmental factors.
 
 ---
@@ -32,7 +28,7 @@ Math + CS @ UIUC. **Currently interested in:** quant trading / research roles, s
 
 **Languages:** Python · C++ · Dart / Flutter · SQL
 
-**Quant and Data:** pandas / NumPy · WebSockets and real-time market data · order books · backtesting · statistics and probability
+**Libraries and Data:** pandas / NumPy · WebSockets and real-time market data · order books · backtesting · statistics and probability
 
 **Tools:** Git · Linux
 
@@ -40,7 +36,7 @@ Math + CS @ UIUC. **Currently interested in:** quant trading / research roles, s
 
 ## 📚 Relevant Coursework
 
-Probability Theory (MATH 461) · Abstract Linear Algebra (MATH 416) · High-Frequency Trading Technology (IE 421) · Numerical Methods (CS 357) · Algorithms and Models of Computation (ECE 374) · Real Analysis (MATH 444 / 447) · Data Structures (CS 225) · Computer Systems (CS 340)
+Probability Theory (MATH 461) · Abstract Linear Algebra (MATH 416) · High-Frequency Trading Technology (IE 421) · Numerical Methods (CS 357) · Algorithms and Models of Computation (CS 374) · Real Analysis (MATH 444) · Data Structures (CS 225) · Computer Systems (CS 340) · Deep Learning (CS 444)
 
 ---
 

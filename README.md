@@ -6,19 +6,19 @@
 
 ## 🔧 Selected Projects
 
-**[Hyperliquid Portfolio Tracker](https://github.com/SaiPatel2006/Hyperliquid-Portfolio-Tracker)** — Real-time portfolio and market tracker for the Hyperliquid exchange. Streams live prices over WebSocket, computes account risk metrics (net equity, leverage, margin usage, unrealized PnL), and renders open positions and spot balances. Layered architecture separating data, domain, and presentation. *Dart / Flutter, Riverpod, WebSockets.*
+**[Hyperliquid Portfolio Tracker](https://github.com/SaiPatel2006/Hyperliquid-Portfolio-Tracker)** — Real-time portfolio and risk tracker for the Hyperliquid exchange. *Dart / Flutter.*
 
-**[Agentic Prediction Market Trader](https://github.com/SaiPatel2006/agentic-ai-prediction-market)** — Research-and-execution framework for prediction markets (Kalshi, Polymarket). Normalizes market, news, and model signals into a common schema, backtests strategy ideas (cross-market divergence, news-repricing lag, resolution mispricing, mean reversion), and routes trades through risk checks and position sizing before any execution. *Python.*
+**[Agentic Prediction Market Trader](https://github.com/SaiPatel2006/agentic-ai-prediction-market)** — Signal, backtesting, and risk-gated execution framework for Kalshi and Polymarket. *Python.*
 
-**Cross-Exchange Market-Making Bot** *(private)* — Prediction-market-making engine quoting across Kalshi (REST) and Polymarket (Gamma API) with RSA-signed authentication and a live terminal dashboard. Correlation-driven quoting plus cross-venue arbitrage monitoring, built as a layered market-data then quoting system. *Python.*
+**Cross-Exchange Market-Making Bot** *(private)* — Market-making and cross-venue arbitrage engine for Kalshi and Polymarket. *Python.*
 
-**IMC Prosperity** *(private)* — Algorithmic trading strategies for IMC's Prosperity global trading competition: market making, arbitrage, and signal-based positioning under simulated market conditions. *Python.*
-
-**[DSA / NeetCode Practice](https://github.com/SaiPatel2006/neetcode-submissions)** — Ongoing data-structures and algorithms problem set for coding-interview preparation. *Python.*
+**IMC Prosperity** *(private)* — Algorithmic trading strategies for IMC's Prosperity global trading competition. *Python.*
 
 ---
 
 ## 🔬 Research
+
+**[Weather and Power Price Risk in Texas](https://github.com/SaiPatel2006/ercot-weather-price-risk)** — How temperature and electricity demand drive price risk in Texas's power grid (ERCOT). Using a year of hourly prices, load, weather, and gas data across four load zones, I fit response surface models and found that weather drives how volatile the day-ahead vs. real-time price gap is, mostly in the cold, but not its average level. *Python, statsmodels.* [Report (PDF)](https://github.com/SaiPatel2006/ercot-weather-price-risk/blob/main/report/Sai_Patel_ERCOT_Report.pdf)
 
 **Wildfire-Risk Options** *(research workstream)* — Data curation and econometrics (WUMI wildfire-risk plus CAISO datasets) toward pricing options on wildfire risk conditional on environmental factors.
 

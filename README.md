@@ -10,7 +10,7 @@
 
 **[Agentic Prediction Market Trader](https://github.com/SaiPatel2006/agentic-ai-prediction-market)** — Signal, backtesting, and risk-gated execution framework for Kalshi and Polymarket. *Python.*
 
-**Cross-Exchange Market-Making Bot** *(private)* — Market-making and cross-venue arbitrage engine for Kalshi and Polymarket. *Python.*
+**Cross-Exchange Market-Making** *(private)* — Market-making and cross-venue arbitrage engine for Kalshi and Polymarket. *Python.*
 
 **IMC Prosperity** *(private)* — Algorithmic trading strategies for IMC's Prosperity global trading competition. *Python.*
 

@@ -24,13 +24,15 @@
 
 ---
 
-## 🛠 Toolbox
 
-**Languages:** Python · C++ · Dart / Flutter · SQL
+### Tech Stack
 
-**Libraries and Data:** pandas / NumPy · WebSockets and real-time market data · order books · backtesting · statistics and probability
+**Languages:** `Python` · `C++` · `SQL` · `JavaScript` · `Dart`  
+**Backend & Real-Time Systems:** `FastAPI` · `WebSockets` · `REST APIs` · `Flutter`  
+**Data & Quantitative:** `pandas` · `NumPy` · `SciPy` · `statsmodels` · `scikit-learn` · `DuckDB`  
+**Infrastructure & Tools:** `Git` · `Linux` · `Docker` · `GCP`  
+**Focus Areas:** `Real-Time Market Data` · `Order-Book Systems` · `Backtesting` · `Statistical Modeling`
 
-**Tools:** Git · Linux
 
 ---
 

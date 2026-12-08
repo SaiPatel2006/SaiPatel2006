@@ -29,7 +29,7 @@
 
 **Languages:** `Python` · `C++` · `SQL` · `JavaScript` · `Dart`  
 **Backend & Real-Time Systems:** `FastAPI` · `WebSockets` · `REST APIs` · `Flutter`  
-**Data & Quantitative:** `pandas` · `NumPy` · `SciPy` · `statsmodels` · `scikit-learn` · `DuckDB`  
+**Data:** `pandas` · `NumPy` · `SciPy` · `statsmodels` · `scikit-learn` · `DuckDB` · `PyTorch`   
 **Infrastructure & Tools:** `Git` · `Linux` · `Docker` · `GCP`  
 **Focus Areas:** `Real-Time Market Data` · `Order-Book Systems` · `Backtesting` · `Statistical Modeling`
 
